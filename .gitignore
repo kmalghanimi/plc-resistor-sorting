@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+camera_captures/
+*.joblib
+test_results*.csv
